@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Year 6 English Literature Study Companion</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        body {
+            background-color: #f8fafc;
+            color: #0f172a;
+        }
+        .view-section {
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+<body class="min-h-screen flex flex-col">
+
+    <nav class="bg-blue-900 text-white shadow-md sticky top-0 z-50 border-b-4 border-blue-700">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex items-center justify-between h-16">
+                <div class="flex-shrink-0 font-bold text-lg tracking-tight flex items-center gap-2">
+                    📖 Y6 English Literature Vault
+                </div>
+                <div class="hidden md:flex space-x-2">
+                    <button data-target="view-quotes" class="nav-btn bg-blue-800 px-3 py-2 rounded-md text-xs font-bold transition-colors">Quotes Bank</button>
+                    <button data-target="view-writing" class="nav-btn text-blue-200 hover:bg-blue-800 px-3 py-2 rounded-md text-xs font-bold transition-colors">PEE Essay Coach</button>
+                    <button data-target="view-quiz" class="nav-btn text-blue-200 hover:bg-blue-800 px-3 py-2 rounded-md text-xs font-bold transition-colors">Literature Quiz</button>
+                </div>
+            </div>
+        </div>
+        <div class="md:hidden flex overflow-x-auto pb-2 px-2 gap-2 border-t border-blue-800 pt-1.5">
+            <button data-target="view-quotes" class="nav-btn bg-blue-800 text-white px-3 py-1.5 rounded text-xs font-bold whitespace-nowrap">Quotes Bank</button>
+            <button data-target="view-writing" class="nav-btn text-blue-200 bg-blue-900/40 px-3 py-1.5 rounded text-xs font-bold whitespace-nowrap">Essay Coach</button>
+            <button data-target="view-quiz" class="nav-btn text-blue-200 bg-blue-900/40 px-3 py-1.5 rounded text-xs font-bold whitespace-nowrap">Lit Quiz</button>
+        </div>
+    </nav>
+
+    <main class="flex-grow max-w-7xl mx-auto w-full px-4 sm:px-6 lg:px-8 py-8">
+
+        <section id="view-quotes" class="view-section block">
+            <div class="bg-gradient-to-r from-blue-900 to-indigo-900 text-white rounded-2xl shadow-lg p-6 md:p-8 mb-8">
+                <span class="text-xs font-bold tracking-widest text-blue-300 uppercase font-mono">Verified Curriculum Evidence</span>
+                <h1 class="text-3xl font-black mt-1">Knowledge Organiser Evidence Vault</h1>
+                <p class="text-blue-100 text-sm mt-2 max-w-3xl">
+                    This repository contains only verified extracts from your text booklets. Use these precise quotes to build your "Exceeding" level paragraphs.
+                </p>
+                
+                <div class="mt-6 flex flex-wrap gap-2">
+                    <button id="lit-btn-all" class="px-4 py-2 bg-white text-blue-900 rounded-lg text-xs font-bold shadow-sm">📚 Show All Verified Quotes</button>
+                    <button id="lit-btn-msnd" class="px-4 py-2 bg-blue-800 text-blue-100 hover:bg-blue-700 rounded-lg text-xs font-bold">🧚 A Midsummer Night's Dream</button>
+                    <button id="lit-btn-peaceful" class="px-4 py-2 bg-blue-800 text-blue-100 hover:bg-blue-700 rounded-lg text-xs font-bold">🪖 Private Peaceful</button>
+                </div>
+            </div>
+
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-6" id="quotes-render-engine">
+                </div>
+        </section>
+
+        <section id="view-writing" class="view-section hidden">
+            <div class="mb-6 border-b border-slate-200 pb-3">
+                <h2 class="text-2xl font-black text-slate-900">✍️ WHAT-HOW-WHY Structural Essay Builder</h2>
+                <p class="text-slate-600 text-sm mt-1">Learn how to embed complex clauses and link to authorial intentions using your exact toolkit formulas.</p>
+            </div>
+
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8">
+                <div class="lg:col-span-2 space-y-6">
+                    <div class="bg-white p-6 rounded-xl border border-slate-200 shadow-sm">
+                        <h3 class="text-xs font-mono font-bold text-blue-900 uppercase tracking-wider mb-3">Verified Model Paragraph: Helena & Demetrius Relationship</h3>
+                        <div class="p-4 bg-slate-50 rounded-lg border border-slate-200 font-serif leading-loose text-base space-y-4 text-slate-800">
+                            <p>
+                                <span class="bg-blue-100 px-1.5 py-0.5 rounded text-xs font-bold text-blue-900 block w-fit mb-1 font-sans font-mono uppercase">WHAT (Intention & Embedded Clause)</span>
+                                Shakespeare presents Helena and Demetrius’ relationship as an unequal balance of power; Helena believes that she has no power, whilst Demetrius abuses her.
+                            </p>
+                            <p>
+                                <span class="bg-emerald-100 px-1.5 py-0.5 rounded text-xs font-bold text-emerald-900 block w-fit mb-1 font-sans font-mono uppercase">HOW (Embedded Quotation Analysis)</span>
+                                When Helena is begging Demetrius to love her, she says, <span class="italic font-bold">"the more you beat me, I will fawn on you"</span>. This suggests that her love for Demetrius makes her willing to sacrifice her own well-being. The word ‘beat’ literally means to hit. 
+                            </p>
+                            <p>
+                                <span class="bg-rose-100 px-1.5 py-0.5 rounded text-xs font-bold text-rose-900 block w-fit mb-1 font-sans font-mono uppercase">WHY (Author Intent & Historical Context)</span>
+                                This implies that Helena’s love is so overwhelming that she has lost respect for herself. Hermia is exaggerating her love by saying that she is so in love that she would not mind being hit by Demetrius. Shakespeare could be revealing how patriarchal standards made women irrational and desperate, because they had no way of getting what they wanted.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-sm h-fit space-y-4">
+                    <h4 class="font-bold text-xs uppercase tracking-wider text-slate-500">Curriculum Intention Verbs</h4>
+                    <div class="flex flex-wrap gap-1.5">
+                        <span class="bg-slate-100 text-slate-800 text-xs px-2 py-1 rounded font-mono font-bold">establishes</span>
+                        <span class="bg-slate-100 text-slate-800 text-xs px-2 py-1 rounded font-mono font-bold">presents</span>
+                        <span class="bg-slate-100 text-slate-800 text-xs px-2 py-1 rounded font-mono font-bold">characterises</span>
+                        <span class="bg-slate-100 text-slate-800 text-xs px-2 py-1 rounded font-mono font-bold">portrays</span>
+                        <span class="bg-slate-100 text-slate-800 text-xs px-2 py-1 rounded font-mono font-bold">exposes</span>
+                        <span class="bg-slate-100 text-slate-800 text-xs px-2 py-1 rounded font-mono font-bold">criticises</span>
+                    </div>
+                    <h4 class="font-bold text-xs uppercase tracking-wider text-slate-500 pt-2">Analytical Connectives</h4>
+                    <ul class="text-xs space-y-2 text-slate-600 font-medium">
+                        <li>• "It is clear that..."</li>
+                        <li>• "...evokes a sense of..."</li>
+                        <li>• "...leads us to assume that..."</li>
+                        <li>• "...gives us the impression that..."</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section id="view-quiz" class="view-section hidden">
+            <div class="bg-white rounded-2xl shadow-sm border border-slate-200 p-6 md:p-8">
+                <div class="border-b border-slate-200 pb-4 mb-6">
+                    <h2 class="text-2xl font-black text-slate-900">⏱️ Retrieval Verification Quiz</h2>
+                    <p class="text-slate-600 text-sm mt-1">Test your mastery over characters, intention patterns, and exact quotes.</p>
+                </div>
+
+                <div id="quiz-setup-panel" class="text-center py-8 space-y-4 max-w-sm mx-auto">
+                    <span class="text-4xl block">🎯</span>
+                    <h3 class="font-bold text-slate-900">Ready to test your memory limits?</h3>
+                    <button id="btn-start-quiz" class="w-full px-6 py-3 bg-blue-900 hover:bg-blue-800 text-white rounded-xl font-bold text-sm shadow transition-colors">
+                        Begin Evaluation
+                    </button>
+                </div>
+
+                <div id="quiz-active-panel" class="hidden max-w-2xl mx-auto space-y-4">
+                    <div id="quiz-question-text" class="text-base md:text-lg font-bold font-serif text-slate-900 mb-4"></div>
+                    <div id="quiz-options-box" class="space-y-2"></div>
+                    <div id="quiz-feedback-box" class="hidden p-4 rounded-xl text-xs leading-relaxed border"></div>
+                    <div class="flex justify-end pt-4">
+                        <button id="btn-next-question" class="hidden px-5 py-2.5 bg-slate-900 text-white rounded-lg font-bold text-xs">Next →</button>
+                    </div>
+                </div>
+
+                <div id="quiz-results-panel" class="hidden text-center max-w-sm mx-auto py-6 space-y-4">
+                    <h3 class="text-xl font-black text-slate-900">Review Complete!</h3>
+                    <div class="text-3xl font-mono font-black text-blue-900" id="final-score-frame">0 / 0</div>
+                    <button id="btn-reset-quiz" class="px-4 py-2 bg-slate-200 text-xs font-bold rounded">Restart</button>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-slate-900 text-slate-400 py-6 text-center text-xs border-t border-slate-800 mt-12">
+        <p>Year 6 English Literature Study Portal • Integrated Text Database Framework</p>
+    </footer>
+
+    <script>
+        const state = {
+            activeView: 'view-quotes',
+            litFilter: 'all'
+        };
+
+        // Strict Data Matrix reflecting ONLY provided image sheets
+        const literatureQuotes = [
+            // --- A MIDSUMMER NIGHT'S DREAM SHEET EXTRACTS ---
+            {
+                text: "A Midsummer Night's Dream",
+                tag: "msnd",
+                quote: "Full of vexation come I, with complaint",
+                speaker: "Egeus (Act 1, Scene 1)",
+                theme: "Patriarchy and Control",
+                analysis: "Shakespeare uses this direct opening assertion to show Egeus establishing his dominance. It highlights his intense frustration and willingness to invoke cruel state power over his daughter Hermia's romantic autonomy."
+            },
+            {
+                text: "A Midsummer Night's Dream",
+                tag: "msnd",
+                quote: "Turn'd her obedience, which is due to me, / To stubborn harshness",
+                speaker: "Egeus (Act 1, Scene 1)",
+                theme: "Disobedience and Rebellion",
+                analysis: "Egeus criticises Hermia for failing to comply with his marital choice. The pairing of 'obedience' and 'stubborn harshness' shows how patriarchal figures interpreted a young woman's personal agency as unnatural defiance."
+            },
+            {
+                text: "A Midsummer Night's Dream",
+                tag: "msnd",
+                quote: "I beg the ancient privilege of Athens, / As she is mine, I may dispose of her",
+                speaker: "Egeus (Act 1, Scene 1)",
+                theme: "Patriarchy and Control",
+                analysis: "The noun choice 'privilege' and verb phrase 'dispose of her' treat a daughter as commodified property. This exposes the extreme, legalised oppressive power structures governing Athenian society."
+            },
+            {
+                text: "A Midsummer Night's Dream",
+                tag: "msnd",
+                quote: "Well, go thy way. Thou shalt not from this grove / Till I torment thee for this injury.—",
+                speaker: "Oberon (Act 2, Scene 2)",
+                theme: "Cruelty and Power",
+                analysis: "Oberon addresses Titania, vowing to use supernatural means to punish her defiance. The volatile phrase 'torment thee' demonstrates how rulers manipulate environments to exert absolute control over their relationships."
+            },
+            {
+                text: "A Midsummer Night's Dream",
+                tag: "msnd",
+                quote: "Will make or man or woman madly dote / Upon the next live creature that it sees",
+                speaker: "Oberon (Act 2, Scene 2)",
+                theme: "Love and its Irrationality",
+                analysis: "This reveals Oberon's blueprint for the magic flower potion. The adverb 'madly' highlights how easily love can be artificially forced into a state of chaotic, irrational obsession."
+            },
+            {
+                text: "A Midsummer Night's Dream",
+                tag: "msnd",
+                quote: "I'll watch Titania when she is asleep / And drop the liquor of it in her eyes.",
+                speaker: "Oberon (Act 2, Scene 2)",
+                theme: "Chaos and Order",
+                analysis: "Oberon schemes to exploit Titania's vulnerable state. This highlights his calculating abuse of authority, setting off a chain reaction of absurd, messy mix-ups across the magical forest."
+            },
+            {
+                text: "A Midsummer Night's Dream",
+                tag: "msnd",
+                quote: "She shall pursue it with the soul of love.",
+                speaker: "Oberon (Act 2, Scene 2)",
+                theme: "Love and its Irrationality",
+                analysis: "This demonstrates Oberon's plan to warp Titania's affection. It underscores the theme that under magical or external manipulation, deepest devotions become grotesque and illogical."
+            },
+            {
+                text: "A Midsummer Night's Dream",
+                tag: "msnd",
+                quote: "I love thee not, therefore pursue me not",
+                speaker: "Demetrius to Helena (Act 2, Scene 1)",
+                theme: "Unrequited Love / Cruelty",
+                analysis: "Demetrius uses a direct, flat rejection. It highlights his coldness and sense of entitlement as a favored suitor, leaving Helena isolated and desperate in the woods."
+            },
+            {
+                text: "A Midsummer Night's Dream",
+                tag: "msnd",
+                quote: "I am sick when I do look on thee",
+                speaker: "Demetrius to Helena (Act 2, Scene 1)",
+                theme: "Cruelty and Power",
+                analysis: "This harsh visceral language emphasizes Demetrius's absolute disgust for Helena's presence. It showcases the emotional cruelty dominant figures can show toward those beneath them in power dynamics."
+            },
+            {
+                text: "A Midsummer Night's Dream",
+                tag: "msnd",
+                quote: "I am your spaniel; and, Demetrius, / The more you beat me, I will fawn on you.",
+                speaker: "Helena to Demetrius (Act 2, Scene 1)",
+                theme: "Love and its Irrationality",
+                analysis: "The canine metaphor 'spaniel' highlights Helena's low self-worth. Willing to endure physical abuse ('beat') just to stay near him, her words reveal how patriarchal structures could drive women to desperate, irrational behaviors."
+            },
+            {
+                text: "A Midsummer Night's Dream",
+                tag: "msnd",
+                quote: "Use me but as your spaniel—spurn me, strike me, / Neglect me, lose me",
+                speaker: "Helena to Demetrius (Act 2, Scene 1)",
+                theme: "Patriarchy and Control",
+                analysis: "A sequence of brutal verbs ('spurn me, strike me') reveals Helena willingly accepting degradation. It highlights how deeply her obsession has eroded her self-preservation instincts."
+            },
+            {
+                text: "A Midsummer Night's Dream",
+                tag: "msnd",
+                quote: "I'll follow thee and make a heaven of hell",
+                speaker: "Helena to Demetrius (Act 2, Scene 1)",
+                theme: "Love and its Irrationality",
+                analysis: "Helena finishes her plea with a powerful religious antithesis ('heaven of hell'). This emphasizes her absolute determination to transform her suffering into joy, no matter how cruel Demetrius becomes."
+            },
+
+            // --- PRIVATE PEACEFUL EVIDENCE TRACKS ---
+            {
+                text: "Private Peaceful",
+                tag: "peaceful",
+                quote: "Tommo, the protagonist and naive narrator; as a character who struggles with loss and the injustices of war.",
+                speaker: "Tommo Profile Overview",
+                theme: "Grief, guilt and family",
+                analysis: "Morpurgo establishes Tommo as an innocent voice forced to witness the cold realities of war. His narrative perspective allows the reader to experience the breakdown of family units under modern conflict."
+            },
+            {
+                text: "Private Peaceful",
+                tag: "peaceful",
+                quote: "Charlie, Tommo’s fiercely loyal older brother and protector; as a symbol of defiance and moral courage.",
+                speaker: "Charlie Profile Overview",
+                theme: "Courage",
+                analysis: "Morpurgo presents Charlie as a standard for moral bravery. His willingness to protect Tommo and stand up to unfair authorities like the Colonel highlights that true courage is found in shielding others, not just following commands."
+            },
+            {
+                text: "Private Peaceful",
+                tag: "peaceful",
+                quote: "Big Joe, who has learning difficulties due to childhood meningitis, as a figure of innocence who contrasts with the cruelty of the world.",
+                speaker: "Big Joe Profile Overview",
+                theme: "Grief, guilt and family",
+                analysis: "Morpurgo characterises Big Joe as a symbol of pure, uncorrupted innocence. His separation from the war's violence serves to highlight the cruel nature of the outside world."
+            },
+            {
+                text: "Private Peaceful",
+                tag: "peaceful",
+                quote: "Mrs Peaceful, a devoted mother; as a resilient figure whose unwavering strength and sacrifices highlight her deep love.",
+                speaker: "Mrs Peaceful Profile Overview",
+                theme: "Grief, guilt and family",
+                analysis: "Morpurgo portrays Mrs Peaceful as a pillar of family survival. Her sacrifices emphasize love as a protective shield against upper-class oppression and hardship."
+            },
+            {
+                text: "Private Peaceful",
+                tag: "peaceful",
+                quote: "The Colonel, a cruel and entitled landowner; as a representation of class oppression, exploiting his power over the Peaceful family without remorse.",
+                speaker: "The Colonel Profile Overview",
+                theme: "Cruelty and power",
+                analysis: "Morpurgo establishes the Colonel to criticise the unfair class system of early 20th-century England. His absolute control over the family's home and choices mirrors the harsh authority soldiers faced on the battlefield."
+            },
+            {
+                text: "Private Peaceful",
+                tag: "peaceful",
+                quote: "Sergeant Hanley, a ruthless and unfeeling leader, as a symbol of military brutality, using fear and punishment to assert control.",
+                speaker: "Sergeant 'Horrible' Hanley Profile Overview",
+                theme: "The injustice of war",
+                analysis: "Morpurgo presents Sergeant Hanley to expose the brutal nature of military discipline. His use of fear and harsh punishment highlights the uncaring power structures that ultimately break young soldiers like Charlie."
+            }
+        ];
+
+        const quizPool = [
+            { q: "Which character begs for the 'ancient privilege of Athens' to dispose of his daughter?", o: ["Theseus", "Lysander", "Egeus", "Demetrius"], a: 2, e: "Egeus states this in Act 1, Scene 1 while demanding control over Hermia's life choices." },
+            { q: "Complete the quote by Helena: 'I am your ______; and, Demetrius, the more you beat me, I will fawn on you.'", o: ["servant", "spaniel", "shadow", "soldier"], a: 1, e: "Helena uses the canine metaphor 'spaniel' to emphasize her desperate devotion." },
+            { q: "Which character does Morpurgo present as a 'symbol of defiance and moral courage' in Private Peaceful?", o: ["The Colonel", "Tommo Peaceful", "Charlie Peaceful", "Sergeant Hanley"], a: 2, e: "Charlie represents moral courage and defiance against unfair authority figures throughout the novel." },
+            { q: "What intention keyword does your knowledge organiser explicitly pair with Egeus?", o: ["complains", "portrays", "presents", "constructs"], a: 0, e: "The knowledge organiser states: 'Egeus – Shakespeare complains about Hermia’s disobedience'." }
+        ];
+
+        const quizState = { idx: 0, score: 0, checked: false };
+
+        function initApp() {
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                btn.addEventListener('click', (e) => {
+                    state.activeView = btn.getAttribute('data-target');
+                    updateViewToggles();
+                });
+            });
+
+            document.getElementById('lit-btn-all').addEventListener('click', () => filterText('all'));
+            document.getElementById('lit-btn-msnd').addEventListener('click', () => filterText('msnd'));
+            document.getElementById('lit-btn-peaceful').addEventListener('click', () => filterText('peaceful'));
+
+            initQuizEngine();
+            renderQuotes();
+        }
+
+        function filterText(tag) {
+            state.litFilter = tag;
+            const buttons = {
+                all: document.getElementById('lit-btn-all'),
+                msnd: document.getElementById('lit-btn-msnd'),
+                peaceful: document.getElementById('lit-btn-peaceful')
+            };
+
+            Object.keys(buttons).forEach(key => {
+                if(key === tag) {
+                    buttons[key].className = "px-4 py-2 bg-white text-blue-900 rounded-lg text-xs font-bold shadow-sm";
+                } else {
+                    buttons[key].className = "px-4 py-2 bg-blue-800 text-blue-100 hover:bg-blue-700 rounded-lg text-xs font-bold";
+                }
+            });
+            renderQuotes();
+        }
+
+        function updateViewToggles() {
+            document.querySelectorAll('.view-section').forEach(sec => {
+                if (sec.id === state.activeView) {
+                    sec.classList.remove('hidden');
+                } else {
+                    sec.classList.add('hidden');
+                }
+            });
+
+            document.querySelectorAll('.nav-btn').forEach(btn => {
+                if (btn.getAttribute('data-target') === state.activeView) {
+                    btn.className = "nav-btn bg-blue-800 text-white px-3 py-2 rounded-md text-xs font-bold transition-colors";
+                } else {
+                    btn.className = "nav-btn text-blue-200 hover:bg-blue-800 px-3 py-2 rounded-md text-xs font-bold transition-colors";
+                }
+            });
+        }
+
+        function renderQuotes() {
+            const container = document.getElementById('quotes-render-engine');
+            if(!container) return;
+            container.innerHTML = '';
+
+            const items = literatureQuotes.filter(q => state.litFilter === 'all' || q.tag === state.litFilter);
+
+            items.forEach(q => {
+                const card = document.createElement('div');
+                card.className = "bg-white p-5 rounded-xl border-t-4 border-blue-800 border-x border-b border-slate-200 shadow-sm flex flex-col justify-between space-y-4";
+                card.innerHTML = `
+                    <div>
+                        <div class="flex justify-between items-center mb-2">
+                            <span class="text-[10px] font-mono uppercase font-bold text-slate-400">${q.text}</span>
+                            <span class="text-[10px] bg-blue-50 text-blue-900 font-bold px-2 py-0.5 rounded">${q.theme}</span>
+                        </div>
+                        <p class="text-slate-900 font-serif italic font-bold text-base">"${q.quote}"</p>
+                        <span class="text-xs text-slate-500 block text-right font-medium mt-1">— ${q.speaker}</span>
+                    </div>
+                    <div class="bg-slate-50 p-3 rounded border border-slate-100 text-xs text-slate-700 leading-relaxed">
+                        <strong class="text-blue-950 block text-[10px] font-mono uppercase tracking-wider mb-1">Analytical Insight:</strong>
+                        ${q.analysis}
+                    </div>
+                `;
+                container.appendChild(card);
+            });
+        }
+
+        function initQuizEngine() {
+            const setup = document.getElementById('quiz-setup-panel');
+            const active = document.getElementById('quiz-active-panel');
+            const results = document.getElementById('quiz-results-panel');
+            const btnStart = document.getElementById('btn-start-quiz');
+            const btnNext = document.getElementById('btn-next-question');
+            const btnReset = document.getElementById('btn-reset-quiz');
+
+            btnStart.addEventListener('click', () => {
+                quizState.idx = 0;
+                quizState.score = 0;
+                setup.classList.add('hidden');
+                active.classList.remove('hidden');
+                loadQuizQuestion();
+            });
+
+            function loadQuizQuestion() {
+                quizState.checked = false;
+                document.getElementById('quiz-feedback-box').classList.add('hidden');
+                btnNext.classList.add('hidden');
+
+                const currentQ = quizPool[quizState.idx];
+                document.getElementById('quiz-question-text').innerText = currentQ.q;
+
+                const box = document.getElementById('quiz-options-box');
+                box.innerHTML = '';
+
+                currentQ.o.forEach((opt, index) => {
+                    const btn = document.createElement('button');
+                    btn.className = "w-full text-left p-3 border border-slate-200 rounded-xl bg-slate-50 text-xs text-slate-800 hover:bg-slate-100 focus:outline-none";
+                    btn.innerText = opt;
+                    btn.addEventListener('click', () => verifySelection(index, btn));
+                    box.appendChild(btn);
+                });
+            }
+
+            function verifySelection(chosen, buttonElement) {
+                if(quizState.checked) return;
+                quizState.checked = true;
+
+                const q = quizPool[quizState.idx];
+                const fb = document.getElementById('quiz-feedback-box');
+                const choices = document.getElementById('quiz-options-box').querySelectorAll('button');
+
+                if (chosen === q.a) {
+                    quizState.score++;
+                    buttonElement.className = "w-full text-left p-3 border border-emerald-500 bg-emerald-50 text-emerald-900 rounded-xl text-xs font-bold focus:outline-none";
+                    fb.innerHTML = `<strong>Correct!</strong> ${q.e}`;
+                    fb.className = "p-4 rounded-xl border bg-emerald-50 border-emerald-200 text-xs text-emerald-950";
+                } else {
+                    buttonElement.className = "w-full text-left p-3 border border-rose-500 bg-rose-50 text-rose-900 rounded-xl text-xs font-bold focus:outline-none";
+                    choices[q.a].className = "w-full text-left p-3 border border-emerald-500 bg-emerald-50 text-emerald-900 rounded-xl text-xs font-bold focus:outline-none";
+                    fb.innerHTML = `<strong>Incorrect.</strong> ${q.e}`;
+                    fb.className = "p-4 rounded-xl border bg-rose-50 border-rose-200 text-xs text-rose-950";
+                }
+
+                fb.classList.remove('hidden');
+                btnNext.classList.remove('hidden');
+                btnNext.innerText = quizState.idx === quizPool.length - 1 ? "End Quiz" : "Next Q →";
+            }
+
+            btnNext.addEventListener('click', () => {
+                if (quizState.idx < quizPool.length - 1) {
+                    quizState.idx++;
+                    loadQuizQuestion();
+                } else {
+                    active.classList.add('hidden');
+                    results.classList.remove('hidden');
+                    document.getElementById('final-score-frame').innerText = `${quizState.score} / ${quizPool.length}`;
+                }
+            });
+
+            btnReset.addEventListener('click', () => {
+                results.classList.add('hidden');
+                setup.classList.remove('hidden');
+            });
+        }
+
+        document.addEventListener('DOMContentLoaded', initApp);
+    </script>
+</body>
+</html>
